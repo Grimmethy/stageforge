@@ -1,0 +1,11 @@
+{
+  "name": "stageforge",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A 3D blockout stage: pose simple humanoid mannequins, place a camera, export pose / depth / per-character mask maps for PromptForge and SceneForge. Standalone local app embedded as an Agent Manager dashboard tab; NOT an agent-manager task-source plugin. register.js is a documented no-op so it can be listed in plugins.json. STUB: no functionality yet, the tab shows the spec and backlog.",
+  "license": "MIT",
+  "main": "register.js",
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}
